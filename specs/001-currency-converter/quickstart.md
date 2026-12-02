@@ -1,8 +1,6 @@
 # Quickstart: Desktop Currency Converter
 
-This guide describes the planned setup and validation commands. The
-application modules are not implemented yet, so the commands become runnable
-after implementation.
+This guide covers setup, execution, and validation of the desktop application.
 
 ## Prerequisites
 
@@ -28,7 +26,7 @@ distribution that includes Tcl/Tk.
 From the repository root:
 
 ```powershell
-py -3.14 -m unittest discover -s tests -v
+python -m unittest discover -s tests -v
 ```
 
 Expected outcome: all unit and workflow tests pass without network access.

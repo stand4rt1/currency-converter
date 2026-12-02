@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValCurs Date="02.12.2026" name="Official exchange rates">
+  <Valute><CharCode>EUR</CharCode><Nominal>2</Nominal><Value>40.0000</Value></Valute>
+  <Valute><CharCode>USD</CharCode><Nominal>1</Nominal><Value>18.0000</Value></Valute>
+  <Valute><CharCode>RON</CharCode><Nominal>1</Nominal><Value>4.0000</Value></Valute>
+  <Valute><CharCode>UAH</CharCode><Nominal>10</Nominal><Value>40.0000</Value></Valute>
+  <Valute><CharCode>GBP</CharCode><Nominal>1</Nominal><Value>23.0000</Value></Valute>
+</ValCurs>
